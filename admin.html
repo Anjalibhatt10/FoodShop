@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin — FoodieExpress</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">FoodieExpress (Admin)</div>
+    <nav class="nav">
+      <a href="index.html">Store</a>
+      <a href="admin.html" class="active">Admin</a>
+    </nav>
+  </header>
+
+  <main class="admin-main">
+    <h2>Admin Panel</h2>
+
+    <div class="admin-grid">
+      <div class="admin-card">
+        <h3>Add / Edit Product</h3>
+        <input id="admId" placeholder="id (auto for new)" />
+        <input id="admName" placeholder="name" />
+        <input id="admPrice" placeholder="price" type="number" />
+        <input id="admImage" placeholder="images/filename.jpg" />
+        <select id="admCategory">
+          <option value="pizza">pizza</option><option value="burger">burger</option><option value="pasta">pasta</option>
+          <option value="desserts">desserts</option><option value="south_indian">south_indian</option><option value="north_indian">north_indian</option><option value="drinks">drinks</option>
+        </select>
+        <button class="btn" onclick="adminSave()">Save Product</button>
+      </div>
+
+      <div class="admin-card">
+        <h3>Products</h3>
+        <div id="adminProducts"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">© 2025 FoodieExpress Admin</footer>
+  <script src="script.js"></script>
+</body>
+</html>

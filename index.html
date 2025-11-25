@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FoodieExpress — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">FoodieExpress</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Menu</a>
+      <a href="cart.html">Cart <span id="cart-count" class="cart-count">0</span></a>
+      <a href="wishlist.html">Wishlist</a>
+      <span id="authActions" class="auth-actions"></span>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>Delicious food, delivered fast</h1>
+        <p>Tap a category to view items — Pizza, Burger, Drinks and more.</p>
+        <div class="hero-actions">
+          <input id="homeSearch" class="search-bar" placeholder="Search dishes, e.g. pizza, dosa, cold coffee..." />
+          <a class="cta" href="products.html">Browse Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="category-section">
+      <h2>Categories</h2>
+      <div class="category-grid">
+        <a class="category-card" href="products.html?category=pizza">
+          <img src="images/pizza.jpg" alt="Pizza">
+          <div class="cat-name">Pizza</div>
+        </a>
+
+        <a class="category-card" href="products.html?category=burger">
+          <img src="images/burger.jpg" alt="Burger">
+          <div class="cat-name">Burger</div>
+        </a>
+
+        <a class="category-card" href="products.html?category=pasta">
+          <img src="images/pasta.png" alt="Pasta">
+          <div class="cat-name">Pasta</div>
+        </a>
+
+        <a class="category-card" href="products.html?category=desserts">
+          <img src="images/desserts.jpg" alt="Desserts">
+          <div class="cat-name">Desserts</div>
+        </a>
+
+        <a class="category-card" href="products.html?category=south_indian">
+          <img src="images/south_indian.jpg" alt="South Indian">
+          <div class="cat-name">South Indian</div>
+        </a>
+
+        <a class="category-card" href="products.html?category=north_indian">
+          <img src="images/north_indian.jpg" alt="North Indian">
+          <div class="cat-name">North Indian</div>
+        </a>
+
+        <a class="category-card" href="products.html?category=drinks">
+          <img src="images/drinks.jpg" alt="Drinks">
+          <div class="cat-name">Drinks</div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">© 2025 FoodieExpress</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

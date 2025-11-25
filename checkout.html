@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Checkout — FoodieExpress</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">FoodieExpress</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Menu</a>
+      <a href="cart.html">Cart</a>
+      <span id="authActionsCheckout" class="auth-actions"></span>
+      <button id="darkToggle2" class="dark-toggle">🌙</button>
+    </nav>
+  </header>
+
+  <main class="checkout-main">
+    <h2>Checkout</h2>
+    <div class="checkout-grid">
+      <div class="checkout-card">
+        <h3>Delivery Address</h3>
+        <input id="addrName" placeholder="Full name" />
+        <input id="addrPhone" placeholder="Phone number" />
+        <textarea id="addrLine" placeholder="Address, street, city, state, pincode"></textarea>
+
+        <h4>Promo Code</h4>
+        <input id="promoCode" placeholder="Enter promo code" />
+        <button class="btn" onclick="applyPromo()">Apply</button>
+      </div>
+
+      <div class="checkout-card">
+        <h3>Order Summary</h3>
+        <div id="checkoutItems"></div>
+        <div class="summary-row">Subtotal: ₹<span id="checkoutSubtotal">0</span></div>
+        <div class="summary-row">Discount: ₹<span id="checkoutDiscount">0</span></div>
+        <div class="summary-row">Delivery: ₹<span id="checkoutDelivery">30</span></div>
+        <div class="summary-row total">Total: ₹<span id="checkoutTotal">0</span></div>
+        <button class="btn checkout" onclick="proceedToPayment()">Proceed to Payment</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">© 2025 FoodieExpress</footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menu — FoodieExpress</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">FoodieExpress</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Menu</a>
+      <a href="cart.html">Cart <span id="cart-count-products" class="cart-count">0</span></a>
+      <a href="wishlist.html">Wishlist</a>
+      <span id="authActionsProducts" class="auth-actions"></span>
+    </nav>
+  </header>
+
+  <main>
+    <section class="products-hero">
+      <div class="products-top">
+        <div>
+          <h2 id="products-title">All Items</h2>
+          <div id="products-sub" class="muted">—</div>
+        </div>
+
+        <div class="filter-row">
+          <input id="productSearch" class="search-bar" placeholder="Search menu..." />
+          <select id="filterVeg" class="select">
+            <option value="all">All</option>
+            <option value="veg">Veg</option>
+            <option value="nonveg">Non-Veg</option>
+          </select>
+          <select id="sortBy" class="select">
+            <option value="default">Default</option>
+            <option value="price_asc">Price low → high</option>
+            <option value="price_desc">Price high → low</option>
+            <option value="name_asc">Name A → Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="productsGrid" class="products-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">© 2025 FoodieExpress</footer>
+
+  <!-- modal -->
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <span id="modalClose" class="close">×</span>
+      <div class="modal-body">
+        <img id="modalImg" src="" alt="">
+        <div class="modal-info">
+          <h3 id="modalTitle"></h3>
+          <p id="modalDesc" class="muted"></p>
+          <div id="modalPrice" class="price"></div>
+
+          <div class="modal-actions">
+            <div class="qty-wrap">
+              <button id="modalQtyMinus">-</button>
+              <div id="modalQty">1</div>
+              <button id="modalQtyPlus">+</button>
+            </div>
+            <div>
+              <button id="modalAddToCart" class="btn">Add to cart</button>
+              <button id="modalWishlist" class="btn outline">♡</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
